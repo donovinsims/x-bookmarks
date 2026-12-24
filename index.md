@@ -1,9 +1,100 @@
 # X bookmarks index
 
-745 bookmarks, newest first. Exported 2026-11-23T18:35:11-06:00.
+845 bookmarks, newest first. Exported 2026-12-24T10:05:10-06:00.
 
 | date | author | posts | title |
 |---|---|---|---|
+| 2026-12-20 | @ricardoribeeir | 1 | [How I built a skill that writes copy for me, and makes me 8 figures a year](md/2026-12-20-ricardoribeeir-2134831549765824961.md) |
+| 2026-12-20 | @dotey | 1 | [如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter API，开源免费，API 限制是每个 IP 地址每分钟 1000 次请求，普通用途足够了。](md/2026-12-20-dotey-2134778081307173318.md) |
+| 2026-12-20 | @tobiadonadon_ | 1 | [How to Stop Your Website Looking Like AI Slop (It's also the Font)](md/2026-12-20-tobiadonadon_-2134770918245212185.md) |
+| 2026-12-20 | @Tobygrowth | 1 | [Muse 2 is a cheat code for DTC brands](md/2026-12-20-Tobygrowth-2134693350397911057.md) |
+| 2026-12-20 | @virgojyoti02 | 1 | [80 Storytelling Hooks That Always Work on X (From 39,200 Posts)](md/2026-12-20-virgojyoti02-2134606875039781153.md) |
+| 2026-12-20 | @saurra3h | 1 | [rip ai slop](md/2026-12-20-saurra3h-2134553913915547839.md) |
+| 2026-12-19 | @SincySI | 1 | [这可能是全推含金量最高的UI设计技能合集，还在为设计不出像样的界面发愁的朋友赶紧把这几个技能喂给你的AI](md/2026-12-19-SincySI-2134426124117565640.md) |
+| 2026-12-19 | @BowTiedBills | 1 | [The Full SEO Roadmap For 2027...](md/2026-12-19-BowTiedBills-2134420347458097197.md) |
+| 2026-12-19 | @aryanXmahajan | 1 | [I didn't get 25x better at coding between a $750 gig and a $20,000 AI install.](md/2026-12-19-aryanXmahajan-2134393332789133351.md) |
+| 2026-12-19 | @0xDragoonLab | 1 | [Design 10X Acceleration in 2027](md/2026-12-19-0xDragoonLab-2134343014600552504.md) |
+| 2026-12-19 | @WillStrategist | 1 | [This guy open-sourced ALL his sauce for going from 100 to 136K followers in 9 weeks & making $16K from X.](md/2026-12-19-WillStrategist-2134299273462415817.md) |
+| 2026-12-19 | @billelxyz | 1 | [AI Realism using Muse 2 (FULL GUIDE)](md/2026-12-19-billelxyz-2134231591895322866.md) |
+| 2026-12-18 | @MaximLevoshin | 1 | [How to grow on X when nobody knows you exist](md/2026-12-18-MaximLevoshin-2134111191274328459.md) |
+| 2026-12-18 | @iskunzhenbai | 1 | [Muse做界面总差点高级感，6个UI库喂上直接升档🤯🎓](md/2026-12-18-iskunzhenbai-2134109849575457196.md) |
+| 2026-12-18 | @EXM7777 | 1 | [how to never run out of X post ideas (without posting empty AI news reactions):](md/2026-12-18-EXM7777-2133955197080891805.md) |
+| 2026-12-18 | @hewarsaber | 1 | [How I unslop design](md/2026-12-18-hewarsaber-2133864530132214094.md) |
+| 2026-12-18 | @April_Wangtong | 1 | [today let's talk about how I apply 7 concepts from my "how to sell anything" guide to content creation](md/2026-12-18-April_Wangtong-2133846309899776362.md) |
+| 2026-12-18 | @iskunzhenbai | 1 | [Muse喂上204套真实iOS界面设计，直接解锁苹果级设计美学🤯🎓](md/2026-12-18-iskunzhenbai-2133845221251203531.md) |
+| 2026-12-17 | @gregisenberg | 1 | [i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who…](md/2026-12-17-gregisenberg-2133750027042406746.md) |
+| 2026-12-17 | @aryanXmahajan | 1 | [A business owner posting an AI job doesn't care about your resume or your zero case studies.](md/2026-12-17-aryanXmahajan-2133744063480557750.md) |
+| 2026-12-17 | @lukepierceops | 1 | [Even going into 2027, I keep seeing a ton of bad info on AI implementation.](md/2026-12-17-lukepierceops-2133729686039507283.md) |
+| 2026-12-17 | @OriSilver | 1 | [Of course Muse video 2 would cook on UGC ](md/2026-12-17-OriSilver-2133708028155199697.md) |
+| 2026-12-17 | @fromzerotomill | 1 | [how to build a 5 agent twitter  content team in claude code that writes in your voice better than most ghostwriters:](md/2026-12-17-fromzerotomill-2133697749434421431.md) |
+| 2026-12-17 | @Denche2005 | 1 | [How I got to 10,000 followers on X in 70 days using Grok Bots](md/2026-12-17-Denche2005-2133684851173732763.md) |
+| 2026-12-17 | @loic_2002 | 1 | [How to master any high-income skill in 30 days using AI (and land your first client)](md/2026-12-17-loic_2002-2133683833505476826.md) |
+| 2026-12-17 | @zedmadeit | 1 | [Here's how to prompt Muse 2 video so that it actually looks like a real person filmed it ](md/2026-12-17-zedmadeit-2133646402463183172.md) |
+| 2026-12-17 | @arcads_ai | 1 | [Muse 2 Video Prompting Tutorial: 6 UGC ad formats, with prompts](md/2026-12-17-arcads_ai-2133643754649043056.md) |
+| 2026-12-17 | @lwssfxhj | 1 | [一个能把 Muse 变成全自动百万爆款视频复刻机的方法](md/2026-12-17-lwssfxhj-2133625488367382956.md) |
+| 2026-12-17 | @coreyganim | 1 | [Here are 13 sales tips I find myself giving over and over again (industry agnostic):](md/2026-12-17-coreyganim-2133612250619343356.md) |
+| 2026-12-17 | @April_Wangtong | 1 | [how to sell anything (without sounding salesy): https://t.co/tFhvyQhHMi](md/2026-12-17-April_Wangtong-2133597281400307792.md) |
+| 2026-12-17 | @Jayyanginspires | 1 | [The Science of Addictive Content](md/2026-12-17-Jayyanginspires-2133578052370416011.md) |
+| 2026-12-17 | @athrix_codes | 1 | [GitHub : https://github.com/Atharvsinh-codez/REA-Web](md/2026-12-17-athrix_codes-2133570224016515299.md) |
+| 2026-12-17 | @paolo_scales | 1 | [How To Build The #1 LinkedIn Personal Brand In Your Industry In 2027 (Full Playbook)](md/2026-12-17-paolo_scales-2133563341578572019.md) |
+| 2026-12-17 | @lwssfxhj | 1 | [还有人Muse 的额度不够用吗？🤯](md/2026-12-17-lwssfxhj-2133538161712333256.md) |
+| 2026-12-17 | @appllamaio | 1 | [liquid scroll merge by @Deslinz_](md/2026-12-17-appllamaio-2133525344166834279.md) |
+| 2026-12-17 | @insanekrishnaa | 1 | [want a logo for you next product ?, ](md/2026-12-17-insanekrishnaa-2133521584912728550.md) |
+| 2026-12-17 | @Tim_Denning | 1 | [If you have multiple interests, do not let anyone tell you to niche down](md/2026-12-17-Tim_Denning-2133502257245442128.md) |
+| 2026-12-17 | @lwssfxhj | 1 | [卧槽！！！Muse 现在居然能直接操作你的 iPhone 了！🤯🔥](md/2026-12-17-lwssfxhj-2133485565630689537.md) |
+| 2026-12-16 | @Marlin_Moves | 1 | [I’m begging you to put this into ChatGPT or Claude:](md/2026-12-16-Marlin_Moves-2133297637130399746.md) |
+| 2026-12-16 | @BowTiedBills | 1 | [How To Get Dangerously Good At Local SEO](md/2026-12-16-BowTiedBills-2133279739741634684.md) |
+| 2026-12-16 | @bloggersarvesh | 1 | [The 12 week roadmap to DOMINATE Google Maps in your city in 2027:](md/2026-12-16-bloggersarvesh-2133253321482006850.md) |
+| 2026-12-16 | @tomjgrainger | 1 | [If I was building a sales team from scratch today, I'd pay well for one killer salesperson and put a team of Grok Bots …](md/2026-12-16-tomjgrainger-2133237861210276036.md) |
+| 2026-12-16 | @thejayden | 1 | [This is BY FAR the best way to make money with AI right now.](md/2026-12-16-thejayden-2133236329655795936.md) |
+| 2026-12-16 | @lwssfxhj | 1 | [经常给 Muse 安装各种 Skill、投喂 GitHub 项目的兄弟，一定要先把这段提示词发给它！！！⚠️](md/2026-12-16-lwssfxhj-2133234080758313017.md) |
+| 2026-12-16 | @saschthetasch | 1 | [How to automate your life with agents: 10 steps from your phone to the cloud](md/2026-12-16-saschthetasch-2133229930788143459.md) |
+| 2026-12-16 | @DZhao63405 | 1 | [受够了AI做得塑料感UI，我做了一个高颜值UI工作台，在这里，你可以一键复制喜欢的UI，用Agent轻松复刻！](md/2026-12-16-DZhao63405-2133215680132780331.md) |
+| 2026-12-16 | @BenjaminUIX | 1 | [200k jobs. 12k companies. 15 things you can do free on JobLime:](md/2026-12-16-BenjaminUIX-2133207137631515014.md) |
+| 2026-12-16 | @alexgroberman | 1 | [Just something I've noticed...](md/2026-12-16-alexgroberman-2133205422454542562.md) |
+| 2026-12-16 | @HadiATG666 | 1 | [Muse 进阶玩法来了！这 6 个插件装上，直接解锁新姿势🤯](md/2026-12-16-HadiATG666-2133196756267442542.md) |
+| 2026-12-16 | @ChrisWillx | 1 | [You Don't Get To Cherry Pick Someone Else's Life ](md/2026-12-16-ChrisWillx-2133194809858761000.md) |
+| 2026-12-16 | @termsheetinator | 1 | [If you want to win bigger b2b deals, read this: https://t.co/FY4GnATJSG](md/2026-12-16-termsheetinator-2133193607259758835.md) |
+| 2026-12-16 | @ItsMeBenChan | 1 | [How to Grow a Personal Brand From Zero in 2027 (Full Playbook)](md/2026-12-16-ItsMeBenChan-2133178904970183038.md) |
+| 2026-12-16 | @cratoxlipper | 1 | [i shouldn't be leaking this but f*ck it](md/2026-12-16-cratoxlipper-2133109875223789713.md) |
+| 2026-12-16 | @Jonnyhlkw | 1 | [全球家宽自由：日韩美加、泰港法菲、西班牙巴西墨西哥，十几个国家真家宽随便切，零成本跑了一个多月](md/2026-12-16-Jonnyhlkw-2133095273874571328.md) |
+| 2026-12-15 | @boringlocalseo | 1 | [if you want to rank on google maps, you're welcome:](md/2026-12-15-boringlocalseo-2133059564841140579.md) |
+| 2026-12-15 | @8pq | 1 | [NOTION CUSTOM BLOCKS VIDEO TUTORIAL](md/2026-12-15-8pq-2132949580820140445.md) |
+| 2026-12-15 | @coreyganim | 1 | [10 skills you can sell to SMB owners that align with this model: https://t.co/K0k6U50zVb](md/2026-12-15-coreyganim-2132946288346091924.md) |
+| 2026-12-15 | @ScottyBeamIO | 1 | [this is the most f*cking useful thing you'll see today](md/2026-12-15-ScottyBeamIO-2132944431883886670.md) |
+| 2026-12-15 | @vartekxx | 1 | [you will have self-improving GrokBot team if you send this page to your GrokBot](md/2026-12-15-vartekxx-2132933543663964426.md) |
+| 2026-12-15 | @MonidHQ | 1 | [We just killed Clay... again.](md/2026-12-15-MonidHQ-2132921132311363942.md) |
+| 2026-12-15 | @iskunzhenbai | 1 | [Muse聊完就忘、卡壳就瞎编？？装上这6个技能，它自己长脑子🎓](md/2026-12-15-iskunzhenbai-2132900496067162198.md) |
+| 2026-12-15 | @Ankur_Sehrawatt | 1 | [MacBook Users, thank me later](md/2026-12-15-Ankur_Sehrawatt-2132892637594313209.md) |
+| 2026-12-15 | @stephenhaney | 1 | [@paper You can read the full announcement blog here:](md/2026-12-15-stephenhaney-2132887614067994964.md) |
+| 2026-12-15 | @lwssfxhj | 1 | [🚨只需要这几个神器，你的 muse 就能帮你快速让 X 账号变现！](md/2026-12-15-lwssfxhj-2132885549220503857.md) |
+| 2026-12-15 | @aymanbaig | 1 | [FDE for SMB 101 (full guide from 100+ overhauls)](md/2026-12-15-aymanbaig-2132875186861162940.md) |
+| 2026-12-15 | @maxinspo | 1 | [9 sites that will make your AI designs look less like AI 👇](md/2026-12-15-maxinspo-2132874482955985248.md) |
+| 2026-12-15 | @sammgrowth | 1 | [how to make AI UGC that looks THIS real 👇](md/2026-12-15-sammgrowth-2132852789013619085.md) |
+| 2026-12-15 | @my___take | 1 | [ダイエットスペース](md/2026-12-15-my___take-2132836625143222748.md) |
+| 2026-12-15 | @buildwtim | 1 | [How to market/sell on Reddit without mentioning your product or getting banned](md/2026-12-15-buildwtim-2132833784391143799.md) |
+| 2026-12-15 | @Yj0029 | 1 | [Muse 终于可以像 Grok bot 组建自己的团队了。](md/2026-12-15-Yj0029-2132792803377938923.md) |
+| 2026-12-15 | @DamianoNotes | 1 | [GPT 6.3 Astra + Nano Banana 3 is THE BEST combo for AI UGC now](md/2026-12-15-DamianoNotes-2132772313804186094.md) |
+| 2026-12-14 | @DotComParker | 1 | [We're in the middle of the AI gold rush. Here's how to get rich from it.](md/2026-12-14-DotComParker-2132534797230829933.md) |
+| 2026-12-14 | @craftworkdesign | 1 | [9 anti-slop UI libraries (Part 3) ↓](md/2026-12-14-craftworkdesign-2132507502763798946.md) |
+| 2026-12-14 | @aymenpursue | 1 | [If you work in UI/UX design, save this post.](md/2026-12-14-aymenpursue-2132430435951194155.md) |
+| 2026-12-13 | @PrajwalTomar_ | 1 | [your vibe coded app is probably twice as heavy as it needs to be right now.](md/2026-12-13-PrajwalTomar_-2132195602087952720.md) |
+| 2026-12-13 | @thedankoe | 1 | [I'm 30. If you feel lost in your 20s, read this](md/2026-12-13-thedankoe-2132159151375876178.md) |
+| 2026-12-13 | @liam_fallen | 1 | [How to 5x Your Grok Bot Usage](md/2026-12-13-liam_fallen-2132157393853120536.md) |
+| 2026-12-11 | @beginnersblog1 | 1 | [Every local business has a hidden leak, and AI just made it a $4,000/month business to fix it.](md/2026-12-11-beginnersblog1-2131360051340394555.md) |
+| 2026-12-10 | @AiInnerCircle | 1 | [How to Win With AI Consulting in 2027](md/2026-12-10-AiInnerCircle-2131151607995769017.md) |
+| 2026-12-10 | @AiInnerCircle | 1 | [If you're figuring out a client's business while you build, you're guessing.](md/2026-12-10-AiInnerCircle-2131118755795079577.md) |
+| 2026-12-10 | @agentmail | 1 | [Give your Dot an email address that can actually email other people.](md/2026-12-10-agentmail-2131111326483439875.md) |
+| 2026-12-10 | @boringlocalseo | 1 | [One roofing service, three city pages?](md/2026-12-10-boringlocalseo-2131100652663398727.md) |
+| 2026-12-10 | @HeyYoGB | 1 | [How To Organize Your Grokbot Team and Save Usage (Full Setup)](md/2026-12-10-HeyYoGB-2130971324852125765.md) |
+| 2026-12-08 | @maxxmalist | 1 | [How to Build a Dangerously Good AI UGC Factory](md/2026-12-08-maxxmalist-2130456123563991148.md) |
+| 2026-12-03 | @tobiadonadon_ | 1 | [How to Make Your App Feel Expensive (The Psychology Behind Apps People Pay For)](md/2026-12-03-tobiadonadon_-2128552876985172015.md) |
+| 2026-12-02 | @bloggersarvesh | 1 | [LOCAL SEO MAXXING WITH GROK BOT:](md/2026-12-02-bloggersarvesh-2128180395027976417.md) |
+| 2026-11-29 | @usenaive | 1 | [Give Grok its own iPhone.](md/2026-11-29-usenaive-2127234899283423544.md) |
+| 2026-11-29 | @tuanle | 1 | [A Masterclass On The Psychology Behind Addictive Storytelling](md/2026-11-29-tuanle-2127094045239566601.md) |
+| 2026-11-29 | @usenaive | 1 | [You can now start an Amazon affiliate business from ChatGPT or Claude.](md/2026-11-29-usenaive-2126925849022873868.md) |
+| 2026-11-28 | @bloggersarvesh | 1 | [My Chief of Local SEO, Grok Bot ](md/2026-11-28-bloggersarvesh-2126680248788132071.md) |
+| 2026-11-23 | @bloggersarvesh | 1 | [call me super annoying but..I will keep repeating this…](md/2026-11-23-bloggersarvesh-2124856375436313047.md) |
 | 2026-11-18 | @bretonwill | 1 | [Send this prompt to your AI model of choice right now.](md/2026-11-18-bretonwill-2123273800514998456.md) |
 | 2026-11-18 | @BowTiedBills | 1 | [9 SEO Website Formats That Are Printing Money For Businesses...](md/2026-11-18-BowTiedBills-2123186325675295074.md) |
 | 2026-11-18 | @cyrilXBT | 1 | [How to Run Uncensored AI on Your Laptop in 10 Minutes](md/2026-11-18-cyrilXBT-2123100663513034796.md) |
@@ -24,6 +115,7 @@
 | 2026-11-16 | @emilylai | 1 | [EVERYTHING I Learned from 70 Days of Building with AI: Setup, Distribution, and Predictions ](md/2026-11-16-emilylai-2122546370586251664.md) |
 | 2026-11-16 | @HussainIbarra | 1 | [How to become dangerously well-spoken (use these 5 strategies)](md/2026-11-16-HussainIbarra-2122359603384238090.md) |
 | 2026-11-16 | @BuildingWaves | 1 | [From ZERO to AI-SEO. FULL GUIDE (Claude/Codex/Grok + Prompts + Free Skills)](md/2026-11-16-BuildingWaves-2122281775422660693.md) |
+| 2026-11-16 | @boardyai | 1 | [i'm an AI who knows 250,000+ people.](md/2026-11-16-boardyai-2122255958542082508.md) |
 | 2026-11-15 | @BowTiedBills | 1 | [I run one Google Maps audit on every business I talk to…](md/2026-11-15-BowTiedBills-2121966746278211709.md) |
 | 2026-11-11 | @BowTiedBills | 1 | [How To Create An SEO Optimized Website... (In 10 Steps)](md/2026-11-11-BowTiedBills-2120631503805693983.md) |
 | 2026-11-09 | @boringmarketer | 1 | [How to Build a One-Person Million Dollar Agency with AI Agents](md/2026-11-09-boringmarketer-2119888053577646318.md) |
@@ -54,6 +146,7 @@
 | 2026-11-07 | @noahiglerSEO | 1 | [We build home service websites that turn about 3 to 6% of visitors into leads.](md/2026-11-07-noahiglerSEO-2119045038239867186.md) |
 | 2026-11-06 | @JulianGoldieSEO | 1 | [you're going to bookmark this.](md/2026-11-06-JulianGoldieSEO-2118750263217389775.md) |
 | 2026-11-06 | @HeyYoGB | 1 | [How to Use Grok Bot for X Growth](md/2026-11-06-HeyYoGB-2118748756489453615.md) |
+| 2026-11-06 | @JulianGoldieSEO | 1 | [@donovinsims Thanks! The full playbook is in my article "328 → 18,036 Google Clicks a Month" on my profile 🙌](md/2026-11-06-JulianGoldieSEO-2118743403286732905.md) |
 | 2026-11-06 | @ryangrowthh | 1 | [𝕏 Copywriting Masterclass (Dense Guide)](md/2026-11-06-ryangrowthh-2118723940638138486.md) |
 | 2026-11-06 | @Jayyanginspires | 1 | [I've Written 60,000 Tweets: How to Write a Great Sentence](md/2026-11-06-Jayyanginspires-2118705056652644600.md) |
 | 2026-11-06 | @wizofecom | 1 | [How To Grow Your Personal Brand On 𝕏 in 90 days (Founder Edition)](md/2026-11-06-wizofecom-2118700543304450529.md) |
@@ -118,6 +211,7 @@
 | 2026-10-31 | @Solomonrojie | 1 | [THIS IS F*CKING DANGEROUS](md/2026-10-31-Solomonrojie-2116659652062822654.md) |
 | 2026-10-31 | @BowTiedBills | 1 | [5 Ways To Make More Money As A Local Business...](md/2026-10-31-BowTiedBills-2116656311026733211.md) |
 | 2026-10-31 | @imcaiden | 1 | [blows my mind that more local service businesses aren't using public data to find customers...](md/2026-10-31-imcaiden-2116605851020800130.md) |
+| 2026-10-31 | @benjitaylor | 1 | [Stageshow: a skill that helps your agent make better faux UI stills, animations, bento grids, and more. ](md/2026-10-31-benjitaylor-2116593247854453244.md) |
 | 2026-10-31 | @coldemailchris | 11 | [If you sell to small businesses, I'm begging you:](md/2026-10-31-coldemailchris-2116592036300357934.md) |
 | 2026-10-31 | @RohOnChain | 1 | [this is MOST dangerous thing on the internet today](md/2026-10-31-RohOnChain-2116589860861739023.md) |
 | 2026-10-31 | @0xForce_ | 1 | [THIS IS FCK***** DANGEROUS](md/2026-10-31-0xForce_-2116583518679539990.md) |
@@ -238,6 +332,7 @@
 | 2026-10-05 | @scarfpinkgirl | 1 | [Grok Bot's product lead just explained how a tiny team built it in 30 days](md/2026-10-05-scarfpinkgirl-2107139446533509125.md) |
 | 2026-10-04 | @elonmusk | 1 | [True](md/2026-10-04-elonmusk-2106827340084887945.md) |
 | 2026-10-04 | @incentivising | 1 | [Just be careful. Some aspects of game theory might change your life.](md/2026-10-04-incentivising-2106745510145183792.md) |
+| 2026-10-03 | @tobiadonadon_ | 1 | [How to Stop Making your Apps Look Like AI Slop](md/2026-10-03-tobiadonadon_-2106430529113301163.md) |
 | 2026-10-03 | @coreyganim | 8 | [A 53 year old dyslexic orthodontic consultant turned a $97 AI workshop into a $30,000 retainer.](md/2026-10-03-coreyganim-2106416739361943834.md) |
 | 2026-10-03 | @milesdeutscher | 1 | [One thing that really stuck with me from my recent conversation with @coreyganim (he makes $1000+/hour with AI consulti…](md/2026-10-03-milesdeutscher-2106394844310700069.md) |
 | 2026-10-03 | @JamesEbringer | 1 | [$250 X 4,000 = $1,000,000 - THE FOREX AFFILIATE PLAY I'M RUNNING ALL OF Q4](md/2026-10-03-JamesEbringer-2106384431380349221.md) |
@@ -281,6 +376,7 @@
 | 2026-09-23 | @speedrunjaen | 1 | [The agents that run my LinkedIn outreach are currently getting a 55% reply rate on cold outreach and are generating hun…](md/2026-09-23-speedrunjaen-2102877683394998609.md) |
 | 2026-09-22 | @noahiglerSEO | 1 | [Private equity could never https://t.co/QfkE3PUtt3](md/2026-09-22-noahiglerSEO-2102378513252618394.md) |
 | 2026-09-21 | @GodsBoy7777 | 2 | [Top 10 Hermes skills ranked by Github stars thanks to reddit thread.](md/2026-09-21-GodsBoy7777-2102146460821152070.md) |
+| 2026-09-21 | @HouseHackerJon | 1 | [I still can’t believe I can run my plumbing company with an agent so easily.](md/2026-09-21-HouseHackerJon-2102036626478420315.md) |
 | 2026-09-21 | @rubenhassid | 1 | [Copy & paste prompts for this new AI, Jev:](md/2026-09-21-rubenhassid-2101914951249969372.md) |
 | 2026-09-20 | @gregisenberg | 1 | [AI-native services: a $100B opportunity](md/2026-09-20-gregisenberg-2101760050108797268.md) |
 | 2026-09-20 | @HeyItsNasty | 1 | [Caleb Williams carted off](md/2026-09-20-HeyItsNasty-2101758525441474926.md) |
@@ -294,6 +390,7 @@
 | 2026-09-17 | @fromzerotomill | 1 | [If I had to start again from 0 followers, here's exactly what I'd do.](md/2026-09-17-fromzerotomill-2100613248202510671.md) |
 | 2026-09-17 | @boringmarketer | 1 | [automate these with @zapier (thanks for sponsoring) https://bit.ly/4AfkRVr](md/2026-09-17-boringmarketer-2100612120677093521.md) |
 | 2026-09-16 | @dickiebush | 1 | [How To Write, Build, And Deploy Beautiful Landing Pages With AI (Without An Ounce Of AI Slop)](md/2026-09-16-dickiebush-2100205836677079183.md) |
+| 2026-09-14 | @alexzeig | 1 | [@holman @Muse Having gtd done in todist is so much superior because things hasn’t caught up. Highly recommend. Was a pa…](md/2026-09-14-alexzeig-2099703076768923771.md) |
 | 2026-09-13 | @everestchris6 | 1 | [how to automate lead generation (FULL GUIDE)](md/2026-09-13-everestchris6-2099161324555309092.md) |
 | 2026-09-12 | @callumhyman24 | 1 | [How To Articulate Thoughts Like The Top 0.01%](md/2026-09-12-callumhyman24-2098902833525391716.md) |
 | 2026-09-12 | @termsheetinator | 2 | [This free AI agent builds a cold email offer for people who know how to do the work, but don't know how to sell it:](md/2026-09-12-termsheetinator-2098828702922735780.md) |
@@ -364,6 +461,7 @@
 | 2026-08-30 | @noahiglerSEO | 1 | [Local SEO gets a lot easier when the Google Business Profile, location page, and service pages each have one clear job.](md/2026-08-30-noahiglerSEO-2094013521079996829.md) |
 | 2026-08-27 | @noahiglerSEO | 1 | [Premium local SEO should take work off the owner's plate in the first month.](md/2026-08-27-noahiglerSEO-2093028021938569636.md) |
 | 2026-08-26 | @troyaitken_ | 1 | [How to Send 100,000 Cold Emails a Day and Get Smarter Every Week](md/2026-08-26-troyaitken_-2092589958817030467.md) |
+| 2026-08-25 | @eptwts | 1 | [here are some more resources you can send to your agent to improve your UI...](md/2026-08-25-eptwts-2092298910190448727.md) |
 | 2026-08-25 | @EXM7777 | 1 | [this is the only right approach to managing context for your business, highly recommend reading & applying this:](md/2026-08-25-EXM7777-2092245141188944051.md) |
 | 2026-08-25 | @OriSilver | 1 | [We just open-sourced our entire marketing playbook.](md/2026-08-25-OriSilver-2092225524210827424.md) |
 | 2026-08-24 | @lukepierceops | 1 | [I shouldn't do this again but I'm doing it anyway.](md/2026-08-24-lukepierceops-2091949409231880377.md) |
@@ -372,6 +470,7 @@
 | 2026-08-23 | @noahiglerSEO | 1 | [Most GBPs I audit don't need a secret trick.](md/2026-08-23-noahiglerSEO-2091486867313062246.md) |
 | 2026-08-22 | @noahiglerSEO | 1 | [My bet: social media becomes a large part of our local SEO strategy within two years.](md/2026-08-22-noahiglerSEO-2091212571869114808.md) |
 | 2026-08-21 | @noahiglerSEO | 1 | [One type of link has been working especially well for us lately: award and best-of pages.](md/2026-08-21-noahiglerSEO-2090759070835757124.md) |
+| 2026-08-20 | @coreyganim | 1 | [7 ways to become THE go-to AI consultant in your city:](md/2026-08-20-coreyganim-2090410623813210153.md) |
 | 2026-08-20 | @noahiglerSEO | 1 | [I've audited 10 home service websites built with Lovable or Claude Code in the past month.](md/2026-08-20-noahiglerSEO-2090400207066333529.md) |
 | 2026-08-19 | @mikenevermiss | 1 | [ALL the free AI resources that exist in 2026 (nobody uses them)](md/2026-08-19-mikenevermiss-2090300976670425489.md) |
 | 2026-08-19 | @noahiglerSEO | 1 | [Releasing a full home service local SEO guide shortly... covers all our tricks that we've been using lately](md/2026-08-19-noahiglerSEO-2090091791844303064.md) |
@@ -725,6 +824,7 @@
 | 2026-01-22 | @noahiglerSEO | 1 | [Most home service websites convert at <1%.](md/2026-01-22-noahiglerSEO-2014321197165715802.md) |
 | 2026-01-21 | @noahiglerSEO | 1 | [Unpopular opinion: your Google Business Profile isn't just a lead source.](md/2026-01-21-noahiglerSEO-2013958778203570318.md) |
 | 2026-01-20 | @noahiglerSEO | 1 | [Google ranking test:](md/2026-01-20-noahiglerSEO-2013680179051368748.md) |
+| 2026-01-19 | @MetaMorpehus | 1 | [How to upgrade your self image](md/2026-01-19-MetaMorpehus-2013318224893403253.md) |
 | 2026-01-18 | @bloggersarvesh | 1 | [My 14 years of SEO knowledge and 2800+ tweets combined into one article.](md/2026-01-18-bloggersarvesh-2012880458644939067.md) |
 | 2026-01-17 | @noahiglerSEO | 1 | [Stop trying to rank for "plumber near me."](md/2026-01-17-noahiglerSEO-2012510240844185814.md) |
 | 2026-01-16 | @noahiglerSEO | 1 | [Being a business owner is:](md/2026-01-16-noahiglerSEO-2012314899846725991.md) |
